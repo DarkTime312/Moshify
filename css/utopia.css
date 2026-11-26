@@ -1,0 +1,107 @@
+/** =============================================
+*            Fluid Typography Clamps
+*        Viewport Range: 360px to 1200px
+*============================================= **/
+
+/* @link https://utopia.fyi/type/calculator?c=360,16,1.2,1200,18,1.333,5,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
+
+:root {
+  /* Step -2: 11.1111px → 10.1301px */
+  --step--2: clamp(0.6331rem, 0.7207rem + -0.1168vw, 0.6944rem);
+
+  /* Step -1: 13.3333px → 13.5034px */
+  --step--1: clamp(0.8333rem, 0.8288rem + 0.0202vw, 0.844rem);
+
+  /* Step 0: 16px → 18px */
+  --step-0: clamp(1rem, 0.9464rem + 0.2381vw, 1.125rem);
+
+  /* Step 1: 19.2px → 23.994px */
+  --step-1: clamp(1.2rem, 1.0716rem + 0.5707vw, 1.4996rem);
+
+  /* Step 2: 23.04px → 31.984px */
+  --step-2: clamp(1.44rem, 1.2004rem + 1.0648vw, 1.999rem);
+
+  /* Step 3: 27.648px → 42.6347px */
+  --step-3: clamp(1.728rem, 1.3266rem + 1.7841vw, 2.6647rem);
+
+  /* Step 4: 33.1776px → 56.832px */
+  --step-4: clamp(2.0736rem, 1.44rem + 2.816vw, 3.552rem);
+
+  /* Step 5: 39.8131px → 75.7571px */
+  --step-5: clamp(2.4883rem, 1.5255rem + 4.279vw, 4.7348rem);
+}
+
+/** ============================================
+ *                  Spaces
+ *============================================= **/
+
+/* @link https://utopia.fyi/space/calculator?c=360,16,1.2,1200,18,1.333,5,2,&s=0.75|0.5|0.25,1.5|2|3|4|6,s-l&g=s,l,xl,12 */
+
+/* stylelint-disable-next-line no-duplicate-selectors */
+:root {
+  /* Space 3xs: 4px → 5px */
+  --space-3xs: clamp(0.25rem, 0.2232rem + 0.119vw, 0.3125rem);
+
+  /* Space 2xs: 8px → 9px */
+  --space-2xs: clamp(0.5rem, 0.4732rem + 0.119vw, 0.5625rem);
+
+  /* Space xs: 12px → 14px */
+  --space-xs: clamp(0.75rem, 0.6964rem + 0.2381vw, 0.875rem);
+
+  /* Space s: 16px → 18px */
+  --space-s: clamp(1rem, 0.9464rem + 0.2381vw, 1.125rem);
+
+  /* Space m: 24px → 27px */
+  --space-m: clamp(1.5rem, 1.4196rem + 0.3571vw, 1.6875rem);
+
+  /* Space l: 32px → 36px */
+  --space-l: clamp(2rem, 1.8929rem + 0.4762vw, 2.25rem);
+
+  /* Space xl: 48px → 54px */
+  --space-xl: clamp(3rem, 2.8393rem + 0.7143vw, 3.375rem);
+
+  /* Space 2xl: 64px → 72px */
+  --space-2xl: clamp(4rem, 3.7857rem + 0.9524vw, 4.5rem);
+
+  /* Space 3xl: 96px → 108px */
+  --space-3xl: clamp(6rem, 5.6786rem + 1.4286vw, 6.75rem);
+
+  /* One-up pairs */
+
+  /* Space 3xs-2xs: 4px → 9px */
+  --space-3xs-2xs: clamp(0.25rem, 0.1161rem + 0.5952vw, 0.5625rem);
+
+  /* Space 2xs-xs: 8px → 14px */
+  --space-2xs-xs: clamp(0.5rem, 0.3393rem + 0.7143vw, 0.875rem);
+
+  /* Space xs-s: 12px → 18px */
+  --space-xs-s: clamp(0.75rem, 0.5893rem + 0.7143vw, 1.125rem);
+
+  /* Space s-m: 16px → 27px */
+  --space-s-m: clamp(1rem, 0.7054rem + 1.3095vw, 1.6875rem);
+
+  /* Space m-l: 24px → 36px */
+  --space-m-l: clamp(1.5rem, 1.1786rem + 1.4286vw, 2.25rem);
+
+  /* Space l-xl: 32px → 54px */
+  --space-l-xl: clamp(2rem, 1.4107rem + 2.619vw, 3.375rem);
+
+  /* Space xl-2xl: 48px → 72px */
+  --space-xl-2xl: clamp(3rem, 2.3571rem + 2.8571vw, 4.5rem);
+
+  /* Space 2xl-3xl: 64px → 108px */
+  --space-2xl-3xl: clamp(4rem, 2.8214rem + 5.2381vw, 6.75rem);
+
+  /* Custom pairs */
+
+  /* Space s-l: 16px → 36px */
+  --space-s-l: clamp(1rem, 0.4643rem + 2.381vw, 2.25rem);
+}
+
+/** ============================================
+ *                  Custom sizes
+ *============================================= **/
+
+/* stylelint-disable-next-line no-duplicate-selectors */
+:root {
+}
