@@ -1,0 +1,7 @@
+/* =================================
+               Misc 
+   ================================= */
+.u-resize-animation-stopper * {
+  transition: none !important;
+  animation-play-state: paused !important;
+}
