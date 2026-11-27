@@ -1,0 +1,55 @@
+.button {
+  --button-animation-speed: 300ms;
+
+  display: inline-flex;
+  gap: 0.5em;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2em 4em;
+  font-size: var(--button-font-size, var(--font-size-s));
+  font-weight: 600;
+  color: var(--button-color);
+  text-transform: uppercase;
+  cursor: pointer;
+  background-color: var(--button-bg);
+  border: 2px solid var(--button-border-color);
+  border-radius: 100vw;
+  transition:
+    color var(--button-animation-speed),
+    background-color var(--button-animation-speed),
+    border-color var(--button-animation-speed);
+}
+
+.button:hover,
+.button:focus-visible {
+  color: var(--button-hover-color);
+  background-color: var(--button-hover-bg);
+  border-color: var(--button-hover-border-color);
+}
+
+.button[data-variant="accent"] {
+  --button-color: var(--color-text-on-color);
+  --button-hover-color: var(--button-color);
+  --button-bg: var(--color-surface-accent);
+  --button-hover-bg: var(--color-surface-accent-hover);
+  --button-border-color: transparent;
+  --button-hover-border-color: var(--button-border-color);
+}
+
+.button[data-variant="outline"] {
+  --button-color: var(--color-text-strong);
+  --button-border-color: var(--button-color);
+  --button-bg: var(--color-surface-base);
+  --button-hover-bg: var(--button-color);
+  --button-hover-color: var(--button-bg);
+  --button-hover-border-color: var(--button-color);
+}
+
+.button[data-variant="secondary"] {
+  --button-color: var(--color-text-on-color);
+  --button-hover-color: var(--button-color);
+  --button-bg: var(--color-surface-secondary);
+  --button-hover-bg: var(--color-surface-secondary-hover);
+  --button-border-color: transparent;
+  --button-hover-border-color: var(--button-border-color);
+}

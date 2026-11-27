@@ -1,0 +1,8 @@
+.logo {
+  display: block;
+  block-size: var(--logo-size, var(--space-l));
+
+  &[data-size="large"] {
+    --logo-size: var(--space-xl);
+  }
+}
