@@ -39,7 +39,7 @@
 
   /* ---------- Color: Orange ---------- */
   --clr-orange-500: #ff3400;
-  --clr-orange-600: #ec3000;
+  --clr-orange-800: #aa2706;
 
   /* ---------- Typography: Font families ---------- */
   --ff-inter: "Inter", arial, helvetica, sans-serif;
@@ -104,7 +104,7 @@
   ); /* badge on secondary card header */
 
   --color-surface-accent: var(--clr-orange-500);
-  --color-surface-accent-hover: var(--clr-orange-600);
+  --color-surface-accent-hover: var(--clr-orange-800);
 
   /* ---------- Color: Icons ---------- */
   --color-icon-primary: var(--clr-blue-400);
@@ -124,4 +124,11 @@
   /* ---------- Color: Selection ---------- */
   --color-selection-bg: var(--color-surface-primary);
   --color-selection-text: var(--color-text-on-color);
+
+  /* ---------- Shape: Border radius ---------- */
+  --radius-xs: 5px;
+  --radius-s: 7px;
+  --radius-m: 20px;
+  --radius-l: 30px;
+  --radius-xl: 40px;
 }
