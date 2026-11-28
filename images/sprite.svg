@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="chevron" viewBox="0 0 51 51">
-    <defs><style>.cls-1{fill:#393939;}.cls-2{fill:#fff;}</style></defs><circle class="cls-1" cx="25.5" cy="25.5" r="25.5"/><rect class="cls-2" x="24.4" y="27.9" width="1.6" height="15.24" rx="0.8" transform="matrix(0.78, -0.63, 0.63, 0.78, -21.26, 15.39)"/><rect class="cls-2" x="33.3" y="27.9" width="1.6" height="15.24" rx="0.8" transform="translate(24 -21.9) rotate(37.3)"/>
+    <defs><style>.chevron-cls-1{fill:#393939;}.cls-2{fill:#fff;}</style></defs><circle class="chevron-cls-1" cx="25.5" cy="25.5" r="25.5"/><rect class="cls-2" x="24.4" y="27.9" width="1.6" height="15.24" rx="0.8" transform="matrix(0.78, -0.63, 0.63, 0.78, -21.26, 15.39)"/><rect class="cls-2" x="33.3" y="27.9" width="1.6" height="15.24" rx="0.8" transform="translate(24 -21.9) rotate(37.3)"/>
   </symbol>
   <symbol id="clock" viewBox="0 0 501.656 501.656">
     <g>
@@ -128,7 +128,7 @@
     </g>
   </symbol>
   <symbol id="search" viewBox="0 0 21.8 23.8">
-    <defs><style>.cls-1{fill:#ecf6fc;}</style></defs><path class="cls-1" d="M11,17.9a8.7,8.7,0,0,0,.8,4.8,1,1,0,0,0,1.2.4.8.8,0,0,0,.4-1.2,8.3,8.3,0,0,1-.7-3.8,7.6,7.6,0,0,1,15.2,1.1A7.7,7.7,0,0,1,16.1,25a.8.8,0,0,0-1.2.2.9.9,0,0,0,.2,1.3A10,10,0,0,0,19.6,28a9.3,9.3,0,0,0,6.1-1.7l5.5,6.4a.9.9,0,0,0,.6.3.7.7,0,0,0,.7-.2.9.9,0,0,0,.1-1.2L27,25.2a8.9,8.9,0,0,0,2.6-5.8A9.3,9.3,0,1,0,11,17.9Z" transform="translate(-10.9 -9.3)"/>
+    <defs><style>.search-cls-1{fill:#ecf6fc;}</style></defs><path class="search-cls-1" d="M11,17.9a8.7,8.7,0,0,0,.8,4.8,1,1,0,0,0,1.2.4.8.8,0,0,0,.4-1.2,8.3,8.3,0,0,1-.7-3.8,7.6,7.6,0,0,1,15.2,1.1A7.7,7.7,0,0,1,16.1,25a.8.8,0,0,0-1.2.2.9.9,0,0,0,.2,1.3A10,10,0,0,0,19.6,28a9.3,9.3,0,0,0,6.1-1.7l5.5,6.4a.9.9,0,0,0,.6.3.7.7,0,0,0,.7-.2.9.9,0,0,0,.1-1.2L27,25.2a8.9,8.9,0,0,0,2.6-5.8A9.3,9.3,0,1,0,11,17.9Z" transform="translate(-10.9 -9.3)"/>
   </symbol>
   <symbol id="settings" viewBox="0 0 485.656 485.656">
     <g>
@@ -212,7 +212,7 @@
   <symbol id="tick" viewBox="0 0 16 11">
     <defs>
     <style>
-    .cls-1 {
+    .tick-cls-1 {
     fill: none;
     stroke: #2dd5a7;
     stroke-width: 2px;
@@ -220,7 +220,7 @@
     }
     </style>
     </defs>
-    <path id="Shape_10_copy_5" data-name="Shape 10 copy 5" class="cls-1" d="M2,4L6,8l8-8"/>
+    <path id="Shape_10_copy_5" data-name="Shape 10 copy 5" class="tick-cls-1" d="M2,4L6,8l8-8"/>
   </symbol>
   <symbol id="wordpress" viewBox="0 0 512 512">
     <g>
@@ -314,22 +314,22 @@
   <symbol id="logo" viewBox="0 0 209 54">
     <defs>
     <style>
-    .cls-1 {
+    .logo-cls-1 {
     fill: #2584ff;
     stroke: #2584ff;
     }
-    .cls-1, .cls-2 {
+    .logo-cls-1, .logo-cls-2 {
     stroke-linecap: round;
     stroke-linejoin: round;
     stroke-width: 10px;
     fill-rule: evenodd;
     }
-    .cls-2 {
+    .logo-cls-2 {
     fill: #ff3400;
     stroke: #ff3400;
     mix-blend-mode: lighten;
     }
-    .cls-3 {
+    .logo-cls-3 {
     font-size: 32.498px;
     fill: #fff;
     font-family: Inter;
@@ -337,8 +337,8 @@
     }
     </style>
     </defs>
-    <path id="Polygon_1_copy_2" data-name="Polygon 1 copy 2" class="cls-1" d="M43.851,29.7L24.244,39.2,32.037,14.02Z"/>
-    <path id="Polygon_1_copy_2-2" data-name="Polygon 1 copy 2" class="cls-2" d="M37.033,29.7L56.64,39.2,48.847,14.02Z"/>
-    <text id="Moshify" class="cls-3" transform="translate(71.466 35.437) scale(0.923)">Moshify</text>
+    <path id="Polygon_1_copy_2" data-name="Polygon 1 copy 2" class="logo-cls-1" d="M43.851,29.7L24.244,39.2,32.037,14.02Z"/>
+    <path id="Polygon_1_copy_2-2" data-name="Polygon 1 copy 2" class="logo-cls-2" d="M37.033,29.7L56.64,39.2,48.847,14.02Z"/>
+    <text id="Moshify" class="logo-cls-3" transform="translate(71.466 35.437) scale(0.923)">Moshify</text>
   </symbol>
 </svg>
