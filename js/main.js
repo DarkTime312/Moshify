@@ -36,12 +36,13 @@ hamburgerLinks.forEach((link) => {
 
 // Temporarily disable all CSS animations and transitions
 // whenever the browser window is being resized
-const resizeObserver = new ResizeObserver((entries) => {
+let resizeTimer;
+
+window.addEventListener("resize", () => {
   document.body.classList.add("u-resize-animation-stopper");
 
-  requestAnimationFrame(() => {
+  clearTimeout(resizeTimer);
+  resizeTimer = setTimeout(() => {
     document.body.classList.remove("u-resize-animation-stopper");
-  });
+  }, 400);
 });
-
-resizeObserver.observe(document.body);
