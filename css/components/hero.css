@@ -1,0 +1,46 @@
+.hero {
+  /*  To prevent the faint 1px white hairline seam
+      between two adjacent dark blocks */
+  margin-block-start: -1px;
+  background-color: var(--color-surface-dark);
+}
+
+.hero__layout {
+  display: grid;
+  gap: var(--space-m-l);
+  place-items: center center;
+
+  @media screen and (width >= 48em) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  @media screen and (width >= 48em) {
+    align-items: start;
+    text-align: start;
+  }
+}
+
+.hero__title {
+  font-size: var(--font-size-4xl);
+  color: var(--color-text-on-dark);
+}
+
+.hero__description {
+  font-size: var(--font-size-l);
+  color: var(--color-text-on-dark-subtle);
+}
+
+.hero__image {
+  max-inline-size: 500px;
+
+  @media screen and (width >= 48em) {
+    max-inline-size: 100%;
+  }
+}
