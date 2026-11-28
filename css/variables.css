@@ -69,7 +69,7 @@
   --color-text-emphasis: var(--clr-slate-600); /* quotes */
   --color-text-base: var(--clr-slate-400); /* body copy */
   --color-text-faint: var(--clr-slate-200); /* input placeholders */
-  --color-text-accent: var(--clr-red-500); /* arrow links */
+  --color-text-accent: var(--clr-orange-500); /* arrow links */
 
   /* ---------- Color: Text (on dark surfaces)---------- */
   --color-text-on-dark: var(--clr-white); /* headings, hovered links */
