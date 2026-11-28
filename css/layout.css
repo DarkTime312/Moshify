@@ -83,6 +83,28 @@ Creates consistent vertical pacing (rhythm) between major sections of a page.
   &[data-region-space="spacious"] {
     --region-padding: var(--space-2xl-3xl);
   }
+
+  &[data-region-slant="left"] {
+    --region-padding-end: var(--space-2xl-3xl);
+
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% 100%,
+      0 calc(100% - var(--space-l-xl))
+    );
+  }
+
+  &[data-region-slant="right"] {
+    --region-padding-end: var(--space-2xl-3xl);
+
+    clip-path: polygon(
+      0 0,
+      100% 0,
+      100% calc(100% - var(--space-l-xl)),
+      0 100%
+    );
+  }
 }
 
 /* ============================================
