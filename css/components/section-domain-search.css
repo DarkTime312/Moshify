@@ -1,0 +1,100 @@
+.section-search-domain {
+  text-align: center;
+}
+
+.search-domain {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.search-domain__search-box {
+  --shadow: 0 0 30px 20px var(--color-shadow-search);
+  --border-radius: 100vw;
+
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+  align-items: center;
+  inline-size: 100%;
+  max-inline-size: 50rem;
+
+  @media screen and (width >=31em) {
+    flex-direction: row;
+    gap: 0;
+    padding: 0.2em;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow);
+
+    &:focus-within {
+      outline: 2px solid var(--color-surface-primary);
+    }
+  }
+}
+
+.search-domain__name {
+  inline-size: 100%;
+  padding: 1.2rem;
+  color: var(--color-text-strong);
+  border: none;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+
+  &:focus-visible {
+    outline: 2px solid var(--color-surface-primary);
+
+    @media screen and (width >= 31em) {
+      outline: none; /* Handled by the parent search-box on larger screens */
+    }
+  }
+
+  &::placeholder {
+    color: var(--color-text-faint);
+  }
+
+  @media screen and (width >=31em) {
+    flex: 25rem 1;
+    padding-block: 0;
+    box-shadow: none;
+  }
+}
+
+.search-domain__button {
+  @media screen and (width >=31em) {
+    flex: 6rem 1;
+    max-inline-size: 18rem;
+    padding-inline: var(--space-m);
+  }
+}
+
+.search-domain__type {
+  inline-size: 100%;
+  padding: 0;
+  margin-inline: 0;
+  border: none;
+
+  --grid-min-item-size: 8em;
+}
+
+.search-domain__radio-label {
+  display: inline-block;
+  padding: 0.2em 1em;
+  font-weight: bold;
+  color: var(--color-text-strong);
+  cursor: pointer;
+  border-radius: 100vw;
+  transition:
+    background-color 200ms,
+    color 200ms;
+
+  .search-domain__radio-button:checked + & {
+    color: var(--color-text-on-color);
+    background-color: var(--color-surface-secondary);
+  }
+
+  /* Shows focus ring on the pill when keyboard user tabs to the radio group! */
+  .search-domain__radio-button:focus-visible + & {
+    outline: 2px solid var(--color-surface-primary);
+    outline-offset: 2px;
+  }
+}

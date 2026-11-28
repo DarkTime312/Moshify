@@ -90,6 +90,144 @@
           </div>
         </div>
       </section>
+      <section class="section-search-domain [ l-region ]">
+        <div class="[ l-wrapper l-flow ]" data-flow-space="l">
+          <h2 class="[ u-color-text-strong u-mx-auto ]">
+            Starting at $10 per month
+          </h2>
+          <p class="[ u-mx-auto ]">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti,
+            exercitationem?
+          </p>
+
+          <form
+            class="search-domain [ l-flow ]"
+            action="/search"
+            method="POST"
+            data-flow-space="2xl"
+          >
+            <div class="search-domain__search-box">
+              <label class="[ u-visually-hidden ]" for="domain-name"
+                >Enter domain name:</label
+              >
+
+              <input
+                type="search"
+                class="search-domain__name"
+                id="domain-name"
+                name="domain-name"
+                required
+                placeholder="Enter domain name here..."
+              />
+              <button
+                type="submit"
+                class="search-domain__button button"
+                data-variant="accent"
+              >
+                <svg aria-hidden="true" width="16" height="16">
+                  <use href="images/sprite.svg#search"></use>
+                </svg>
+                search <span class="[ u-visually-hidden ]">for domain</span>
+              </button>
+            </div>
+
+            <fieldset
+              class="search-domain__type [ l-auto-grid ]"
+              data-grid-mode="fit"
+            >
+              <legend class="[ u-visually-hidden ]">
+                Choose domain extension
+              </legend>
+
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-com"
+                  name="type"
+                  value="dot-com"
+                  checked
+                />
+                <label class="search-domain__radio-label" for="dot-com">
+                  <span class="[ u-visually-hidden ]">buy</span> .com
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $9</label
+                >
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-sg"
+                  name="type"
+                  value="dot-sg"
+                />
+                <label class="search-domain__radio-label" for="dot-sg">
+                  <span class="[ u-visually-hidden ]">buy</span> .sg
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $10</label
+                >
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-space"
+                  name="type"
+                  value="dot-space"
+                />
+                <label class="search-domain__radio-label" for="dot-space">
+                  <span class="[ u-visually-hidden ]">buy</span> .space
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $11</label
+                >
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-info"
+                  name="type"
+                  value="dot-info"
+                />
+                <label class="search-domain__radio-label" for="dot-info">
+                  <span class="[ u-visually-hidden ]">buy</span> .info
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $14</label
+                >
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-net"
+                  name="type"
+                  value="dot-net"
+                />
+                <label class="search-domain__radio-label" for="dot-net">
+                  <span class="[ u-visually-hidden ]">buy</span> .net
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $10</label
+                >
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-xyz"
+                  name="type"
+                  value="dot-xyz"
+                />
+                <label class="search-domain__radio-label" for="dot-xyz">
+                  <span class="[ u-visually-hidden ]">buy</span> .xyz
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $10</label
+                >
+              </div>
+            </fieldset>
+          </form>
+        </div>
+      </section>
     </main>
   </body>
 </html>
