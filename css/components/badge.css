@@ -1,0 +1,8 @@
+.badge {
+  padding: 0.2em 1em;
+  font-size: var(--badge-font-size, inherit);
+  font-weight: bold;
+  color: var(--badge-color, inherit);
+  background-color: var(--badge-bg, transparent);
+  border-radius: 100vw;
+}
