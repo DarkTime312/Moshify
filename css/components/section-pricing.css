@@ -1,0 +1,103 @@
+.section-pricing__layout {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xl);
+  align-items: center;
+
+  @media screen and (width >= 59em) {
+    flex-direction: row;
+    align-items: stretch;
+  }
+}
+
+.price-plan {
+  --badge-bg: var(--color-surface-secondary-strong);
+  --badge-font-size: var(--font-size-s);
+
+  position: relative;
+  display: flex; /* To enforce equal card heights */
+  flex-direction: column;
+  inline-size: 100%;
+  max-inline-size: 28rem;
+  overflow: hidden;
+  border-radius: var(--radius-s);
+  box-shadow: 0 0 20px 10px var(--color-shadow-card);
+  transition: transform 0.2s ease-out;
+
+  &:hover {
+    transform: scale(1.05);
+  }
+
+  &[data-featured] {
+    --card-header-bg: var(--color-surface-primary);
+    --badge-bg: var(--color-surface-primary-strong);
+
+    @media screen and (width >= 59em) {
+      transform: scale(1.1);
+
+      &:hover {
+        transform: scale(1.15);
+      }
+    }
+  }
+}
+
+.price-plan__header {
+  padding: var(--space-s);
+  padding-inline-end: var(--space-l);
+  color: var(--color-text-on-color);
+  background-color: var(--card-header-bg, var(--color-surface-secondary));
+
+  .price-plan[data-featured] &::before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding-inline: var(--space-2xs) var(--space-m);
+    font-weight: bold;
+    content: "Popular";
+    background-color: var(--color-surface-brand-dark);
+    clip-path: polygon(0 0, 100% 0, 85% 48%, 100% 100%, 0 100%);
+    transform: translateX(90%) rotate(90deg);
+    transform-origin: top left;
+  }
+}
+
+.price-plan__title {
+  font-size: var(--font-size-l);
+}
+
+.price-plan__price-wrapper {
+  --cluster-wrap: wrap-reverse;
+  --cluster-gap: var(--space-s);
+  --cluster-vertical-alignment: baseline;
+}
+
+.price-plan__price {
+  line-height: 1;
+
+  span {
+    font-size: var(--font-size-3xl);
+  }
+}
+
+.price-plan__discount {
+  text-transform: uppercase;
+}
+
+.price-plan__body {
+  display: flex;
+  flex-grow: 1; /* To expand and fill the available space */
+  flex-direction: column;
+  justify-content: space-between;
+  padding: var(--space-l);
+}
+
+.price-plan__list {
+  --icon-color: var(--color-icon-success);
+
+  color: var(--color-text-strong);
+}
+
+.price-plan__button {
+  inline-size: 100%;
+}

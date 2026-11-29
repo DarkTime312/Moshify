@@ -13,4 +13,5 @@
 @import url("components/badge.css") layer(components);
 @import url("components/section-domain-search.css") layer(components);
 @import url("components/icon-list.css") layer(components);
+@import url("components/section-pricing.css") layer(components);
 @import url("utilities.css") layer(utilities);
