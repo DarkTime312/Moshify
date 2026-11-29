@@ -37,6 +37,9 @@
   /* ---------- Color: Indigo ---------- */
   --clr-indigo-950: #1b0760;
 
+  /* ---------- Color: Teal ---------- */
+  --clr-teal-500: #2dd5a7;
+
   /* ---------- Color: Orange ---------- */
   --clr-orange-500: #ff3400;
   --clr-orange-800: #aa2706;
@@ -105,10 +108,14 @@
 
   --color-surface-accent: var(--clr-orange-500);
   --color-surface-accent-hover: var(--clr-orange-800);
+  --color-surface-brand-dark: var(
+    --clr-indigo-950
+  ); /* card ribbon / featured tag */
 
   /* ---------- Color: Icons ---------- */
   --color-icon-primary: var(--clr-blue-400);
   --color-icon-on-dark: var(--clr-white);
+  --color-icon-success: var(--clr-teal-500);
 
   /* ---------- Color: Borders & rings ---------- */
   --color-border-default: var(--clr-neutral-300); /* inputs, input groups */
