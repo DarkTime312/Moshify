@@ -64,6 +64,7 @@
 
 .price-plan__title {
   font-size: var(--font-size-l);
+  color: inherit;
 }
 
 .price-plan__price-wrapper {
