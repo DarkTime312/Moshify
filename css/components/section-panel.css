@@ -1,0 +1,53 @@
+.section-panel {
+  overflow: clip; /* Prevents wide bleed image from creating horizontal scroll */
+  color: var(--color-text-on-dark);
+  background-color: var(--color-surface-dark);
+}
+
+.section-panel__title {
+  margin-inline: auto;
+  color: inherit;
+  text-align: center;
+}
+
+.section-panel__layout {
+  display: grid;
+  gap: var(--space-l);
+
+  @media screen and (width >= 48em) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.section-panel__image {
+  justify-self: center;
+
+  @media screen and (width >= 48em) {
+    justify-self: end;
+    inline-size: 700px;
+    max-inline-size: none;
+  }
+}
+
+.panel-feature {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+
+  @container (width >= 31em) {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+}
+
+.panel-feature__icon {
+  flex-shrink: 0;
+}
+
+.panel-feature__title {
+  color: inherit;
+}
+
+.panel-feature__description {
+  color: var(--color-text-on-dark-muted);
+}

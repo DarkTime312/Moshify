@@ -16,4 +16,5 @@
 @import url("components/section-pricing.css") layer(components);
 @import url("components/icon.css") layer(components);
 @import url("components/section-showcase.css") layer(components);
+@import url("components/section-panel.css") layer(components);
 @import url("utilities.css") layer(utilities);
