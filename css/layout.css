@@ -48,6 +48,15 @@
     --flow-multiplier: 2.5;
   }
 
+  /* MODIFIERS: Fluid sizes */
+  &[data-flow-space="fluid-xl-2xl"] > * {
+    --flow-space: var(--space-xl-2xl);
+  }
+
+  &[data-flow-space="fluid-2xl-3xl"] > * {
+    --flow-space: var(--space-2xl-3xl);
+  }
+
   /* EXECUTION: Apply the margin
      WARNING: data-flow-recursive targets ALL descendants.
         Use with caution as it can easily break complex nested components.
