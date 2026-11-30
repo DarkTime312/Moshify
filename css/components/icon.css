@@ -1,0 +1,5 @@
+.icon {
+  inline-size: var(--space-m-l);
+  block-size: var(--space-m-l);
+  fill: var(--color-icon-primary);
+}
