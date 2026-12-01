@@ -19,4 +19,5 @@
 @import url("components/section-showcase.css") layer(components);
 @import url("components/section-panel.css") layer(components);
 @import url("components/section-testimonial.css") layer(components);
+@import url("components/section-cta.css") layer(components);
 @import url("utilities.css") layer(utilities);
