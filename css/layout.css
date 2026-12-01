@@ -521,6 +521,10 @@ a small margin so it doesn't touch the very edges */
 /* ==========================
             THE FRAME 
    ========================== */
+@property --frame-ratio {
+  syntax: "*";
+  inherits: false;
+}
 
 /* 
 The Frame is a layout designed to force an element to maintain
@@ -544,8 +548,13 @@ Your CSS takes absolute control over how they are framed in the layout!
   overflow: hidden; /* Hide the cropped bits */
 
   /* 2. The Media inside the Frame */
+  & > picture {
+    display: contents;
+  }
+
   & > img,
-  & > video {
+  & > video,
+  & > picture > img {
     inline-size: 100%; /* Width 100% */
     block-size: 100%; /* Height 100% */
 
