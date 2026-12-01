@@ -1,0 +1,7 @@
+.section-header {
+  text-align: center;
+
+  & > * {
+    margin-inline: auto;
+  }
+}

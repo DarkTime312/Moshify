@@ -5,9 +5,7 @@
 }
 
 .section-panel__title {
-  margin-inline: auto;
   color: inherit;
-  text-align: center;
 }
 
 .section-panel__layout {
