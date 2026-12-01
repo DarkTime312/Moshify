@@ -8,11 +8,6 @@
   }
 }
 
-.showcase__icon-frame {
-  inline-size: var(--space-l-xl);
-  background-color: var(--color-surface-sunken);
-}
-
 .showcase__title {
   --flow-space: var(--space-s);
 }

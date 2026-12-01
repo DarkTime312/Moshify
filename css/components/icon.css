@@ -1,5 +1,10 @@
 .icon {
   inline-size: var(--space-m-l);
   block-size: var(--space-m-l);
-  fill: var(--color-icon-primary);
+  fill: var(--icon-color, var(--color-icon-primary));
+}
+
+.icon-frame {
+  inline-size: var(--icon-frame-size, var(--space-l-xl));
+  background-color: var(--icon-frame-bg, var(--color-surface-sunken));
 }
