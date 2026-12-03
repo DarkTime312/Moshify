@@ -1,4 +1,19 @@
 // ===========================
+//        Toggle Buttons
+// =========================
+
+function toggleAriaExpanded(btn) {
+  const isExpanded = btn.getAttribute("aria-expanded") === "true";
+  btn.setAttribute("aria-expanded", !isExpanded);
+}
+
+const toggles = document.querySelectorAll("[aria-expanded]");
+
+toggles.forEach((btn) => {
+  btn.addEventListener("click", () => toggleAriaExpanded(btn));
+});
+
+// ===========================
 //        Mobile Menu
 // =========================
 const hamburgerBtn = document.querySelector('[aria-controls="primary-nav"]');
@@ -6,19 +21,9 @@ const hamburgerLinks = document.querySelectorAll(".primary-nav a");
 
 const isMenuOpen = () => hamburgerBtn.getAttribute("aria-expanded") === "true";
 
-function toggleHamburgerMenu() {
-  // If it's open, we want to close it (false). If closed, we want to open it (true).
-  const willOpen = !isMenuOpen();
-
-  // Update Accessibility attributes
-  hamburgerBtn.setAttribute("aria-expanded", willOpen);
-}
-
-hamburgerBtn.addEventListener("click", toggleHamburgerMenu);
-
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape" && isMenuOpen()) {
-    toggleHamburgerMenu();
+    toggleAriaExpanded(hamburgerBtn);
     hamburgerBtn.focus(); // Return focus to button for keyboard users
   }
 });
@@ -26,7 +31,7 @@ document.addEventListener("keydown", (e) => {
 // Close the menu on link click
 hamburgerLinks.forEach((link) => {
   link.addEventListener("click", () => {
-    if (isMenuOpen()) toggleHamburgerMenu();
+    if (isMenuOpen()) toggleAriaExpanded(hamburgerBtn);
   });
 });
 
@@ -46,3 +51,14 @@ window.addEventListener("resize", () => {
     document.body.classList.remove("u-resize-animation-stopper");
   }, 400);
 });
+
+// ===========================
+//        Page footer
+// =========================
+
+function updateCopyrightYear() {
+  const copyrightYear = document.getElementById("copyright-year");
+  copyrightYear.innerText = new Date().getFullYear();
+}
+
+updateCopyrightYear();
