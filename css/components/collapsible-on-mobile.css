@@ -1,0 +1,36 @@
+.collapsible-on-mobile {
+  --animation-speed: 500ms;
+
+  @media screen and (width < 48em) {
+    visibility: hidden;
+    max-block-size: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition:
+      max-block-size var(--animation-speed),
+      opacity calc(var(--animation-speed) - 50ms),
+      visibility var(--animation-speed);
+
+    [aria-expanded="true"] + & {
+      visibility: visible;
+      max-block-size: 15rem;
+      opacity: 1;
+    }
+
+    /* Progressive enhancement for browsers supporting
+       auto-size animations (Chrome/Edge) */
+    @supports (interpolate-size: allow-keywords) {
+      block-size: 0;
+      max-block-size: none;
+      interpolate-size: allow-keywords;
+      transition:
+        block-size var(--animation-speed),
+        opacity calc(var(--animation-speed) - 50ms),
+        visibility var(--animation-speed);
+
+      [aria-expanded="true"] + & {
+        block-size: auto;
+      }
+    }
+  }
+}

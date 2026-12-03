@@ -8,6 +8,7 @@
 @import url("layout.css") layer(layout);
 @import url("components/button.css") layer(components);
 @import url("components/logo.css") layer(components);
+@import url("components/collapsible-on-mobile.css") layer(components);
 @import url("components/page-header.css") layer(components);
 @import url("components/section-header.css") layer(components);
 @import url("components/hero.css") layer(components);
