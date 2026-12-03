@@ -7,10 +7,17 @@
   flex-direction: column;
   gap: var(--space-m-l);
   align-items: center;
+  margin-block-end: -3rem;
   color: var(--color-text-on-color);
   text-align: center;
   background-color: var(--color-surface-primary);
   border-radius: var(--radius-s);
+  isolation: isolate;
+
+  /* Override the global reset  */
+  ::selection {
+    background-color: var(--color-surface-accent);
+  }
 
   h2 {
     color: inherit;
