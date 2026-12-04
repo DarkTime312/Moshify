@@ -2,10 +2,13 @@
   "name": "moshify",
   "version": "1.0.0",
   "description": "",
+  "browserslist": "defaults, not dead",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "lightningcss --bundle --minify css/main.css -o css/main.css"
+    "compile": "lightningcss --bundle --sourcemap css/main.css -o dist/main.css",
+    "dev": "chokidar \"css/**/*.css\" -c \"npm run compile\" --initial",
+    "build": "lightningcss --bundle --minify --sourcemap css/main.css -o dist/main.css"
   },
   "repository": {
     "type": "git",
@@ -19,7 +22,8 @@
     "url": "https://github.com/DarkTime312/Moshify/issues"
   },
   "homepage": "https://github.com/DarkTime312/Moshify#readme",
-  "dependencies": {
+  "devDependencies": {
+    "chokidar-cli": "^3.0.0",
     "lightningcss-cli": "^1.33.0"
   }
 }
