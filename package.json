@@ -2,13 +2,17 @@
   "name": "moshify",
   "version": "1.0.0",
   "description": "",
-  "browserslist": "defaults, not dead",
+  "browserslist": [
+    "> 0.1% in IR",
+    "since 2019",
+    "not dead"
+  ],
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "compile": "mkdir -p dist && lightningcss --bundle --sourcemap css/main.css -o dist/main.css",
+    "compile": "mkdir -p dist && lightningcss --bundle --browserslist --sourcemap css/main.css -o dist/main.css",
     "dev": "chokidar \"css/**/*.css\" -c \"npm run compile\" --initial",
-    "build": "mkdir -p dist && lightningcss --bundle --minify --sourcemap css/main.css -o dist/main.css"
+    "build": "mkdir -p dist && lightningcss --bundle --minify --browserslist --sourcemap css/main.css -o dist/main.css"
   },
   "repository": {
     "type": "git",
