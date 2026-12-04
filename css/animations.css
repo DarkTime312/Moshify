@@ -1,0 +1,77 @@
+@media (prefers-reduced-motion: no-preference) {
+  [data-animate][data-animate-state="hidden"] {
+    /* Hide element initially so it doesn't flash before scrolling into view */
+    opacity: 0;
+  }
+
+  [data-animate][data-animate-state="visible"] {
+    animation-duration: var(--animation-speed, 400ms);
+    animation-timing-function: var(--animation-function, ease);
+
+    &[data-animate="zoom-in"] {
+      animation-name: zoom-in;
+    }
+
+    &[data-animate="zoom-in-up"] {
+      animation-name: zoom-in-up;
+    }
+
+    &[data-animate="zoom-in-left"] {
+      animation-name: zoom-in-left;
+    }
+
+    &[data-animate="fade-up"] {
+      animation-name: fade-up;
+    }
+
+    &[data-animate="fade-right"] {
+      animation-name: fade-right;
+    }
+
+    &[data-animate="fade-left"] {
+      animation-name: fade-left;
+    }
+  }
+}
+
+@keyframes zoom-in {
+  from {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+
+@keyframes zoom-in-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 100px, 0) scale(0.6);
+  }
+}
+
+@keyframes zoom-in-left {
+  from {
+    opacity: 0;
+    transform: translate3d(100px, 0, 0) scale(0.6);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 100px, 0);
+  }
+}
+
+@keyframes fade-right {
+  from {
+    opacity: 0;
+    transform: translate3d(-100px, 0, 0);
+  }
+}
+
+@keyframes fade-left {
+  from {
+    opacity: 0;
+    transform: translate3d(100px, 0, 0);
+  }
+}

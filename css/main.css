@@ -23,4 +23,5 @@
 @import url("components/section-testimonial.css") layer(components);
 @import url("components/section-cta.css") layer(components);
 @import url("components/page-footer.css") layer(components);
+@import url("animations.css") layer(utilities);
 @import url("utilities.css") layer(utilities);

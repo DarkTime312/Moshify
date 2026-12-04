@@ -52,6 +52,30 @@ window.addEventListener("resize", () => {
   }, 400);
 });
 
+// Only observe elements that aren't already visible
+const animatedElements = document.querySelectorAll(
+  '[data-animate]:not([data-animate-state="visible"])',
+);
+
+const scrollObserver = new IntersectionObserver(
+  (entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.setAttribute("data-animate-state", "visible");
+        observer.unobserve(entry.target); // Play only once!
+      }
+    });
+  },
+  {
+    threshold: 0.15, // Triggers when 15% of the element is visible
+  },
+);
+
+animatedElements.forEach((el) => {
+  el.setAttribute("data-animate-state", "hidden");
+  scrollObserver.observe(el);
+});
+
 // ===========================
 //        Page footer
 // =========================
