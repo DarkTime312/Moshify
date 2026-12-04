@@ -1,5 +1,5 @@
 .collapsible-on-mobile {
-  --animation-speed: 500ms;
+  --collapse-animation-speed: 500ms;
 
   @media screen and (width < 48em) {
     visibility: hidden;
@@ -7,9 +7,9 @@
     overflow: hidden;
     opacity: 0;
     transition:
-      max-block-size var(--animation-speed),
-      opacity calc(var(--animation-speed) - 50ms),
-      visibility var(--animation-speed);
+      max-block-size var(--collapse-animation-speed),
+      opacity calc(var(--collapse-animation-speed) - 50ms),
+      visibility var(--collapse-animation-speed);
 
     [aria-expanded="true"] + & {
       visibility: visible;
@@ -24,9 +24,9 @@
       max-block-size: none;
       interpolate-size: allow-keywords;
       transition:
-        block-size var(--animation-speed),
-        opacity calc(var(--animation-speed) - 50ms),
-        visibility var(--animation-speed);
+        block-size var(--collapse-animation-speed),
+        opacity calc(var(--collapse-animation-speed) - 50ms),
+        visibility var(--collapse-animation-speed);
 
       [aria-expanded="true"] + & {
         block-size: auto;
