@@ -18,8 +18,8 @@
     box-shadow 0.2s;
 
   svg {
-    width: var(--space-l);
-    height: auto;
+    inline-size: var(--space-l);
+    block-size: auto;
   }
 
   &[aria-expanded="true"] {
