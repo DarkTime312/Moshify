@@ -12,7 +12,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "mkdist": "node -e \"require('fs').mkdirSync('dist', { recursive: true })\"",
     "precompile": "npm run mkdist",
-    "compile": "lightningcss --bundle --browserslist --sourcemap css/main.css -o dist/main.css",
+    "compile": "lightningcss --bundle --sourcemap css/main.css -o dist/main.css",
     "dev": "chokidar \"css/**/*.css\" -c \"npm run compile\" --initial",
     "prebuild": "npm run mkdist",
     "build": "lightningcss --bundle --minify --browserslist --sourcemap css/main.css -o dist/main.css"
