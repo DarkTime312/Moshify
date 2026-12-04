@@ -10,9 +10,12 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "compile": "mkdir -p dist && lightningcss --bundle --browserslist --sourcemap css/main.css -o dist/main.css",
+    "mkdist": "node -e \"require('fs').mkdirSync('dist', { recursive: true })\"",
+    "precompile": "npm run mkdist",
+    "compile": "lightningcss --bundle --browserslist --sourcemap css/main.css -o dist/main.css",
     "dev": "chokidar \"css/**/*.css\" -c \"npm run compile\" --initial",
-    "build": "mkdir -p dist && lightningcss --bundle --minify --browserslist --sourcemap css/main.css -o dist/main.css"
+    "prebuild": "npm run mkdist",
+    "build": "lightningcss --bundle --minify --browserslist --sourcemap css/main.css -o dist/main.css"
   },
   "repository": {
     "type": "git",
