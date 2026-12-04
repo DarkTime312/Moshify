@@ -13,7 +13,8 @@
     "mkdist": "node -e \"require('fs').mkdirSync('dist', { recursive: true })\"",
     "precompile": "npm run mkdist",
     "compile": "lightningcss --bundle --sourcemap css/main.css -o dist/main.css",
-    "dev": "chokidar \"css/**/*.css\" -c \"npm run compile\" --initial",
+    "predev": "npm run compile",
+    "dev": "chokidar \"css/**/*.css\" -c \"lightningcss --bundle --sourcemap css/main.css -o dist/main.css\"",
     "prebuild": "npm run mkdist",
     "build": "lightningcss --bundle --minify --browserslist --sourcemap css/main.css -o dist/main.css"
   },
