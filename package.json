@@ -8,7 +8,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "compile": "mkdir -p dist && lightningcss --bundle --sourcemap css/main.css -o dist/main.css",
     "dev": "chokidar \"css/**/*.css\" -c \"npm run compile\" --initial",
-    "build": "lightningcss --bundle --minify --sourcemap css/main.css -o dist/main.css"
+    "build": "mkdir -p dist && lightningcss --bundle --minify --sourcemap css/main.css -o dist/main.css"
   },
   "repository": {
     "type": "git",
