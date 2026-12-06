@@ -8,7 +8,6 @@
   /* ---------- Color: Neutrals ---------- */
   --clr-white: #fff;
   --clr-neutral-100: #f3f3f3;
-  --clr-neutral-300: #ccc;
   --clr-neutral-500: #777;
   --clr-neutral-600: #666;
   --clr-neutral-800: #393939;
@@ -30,7 +29,6 @@
   --clr-cyan-500: #02cdf1;
 
   /* ---------- Color: Blue ---------- */
-  --clr-blue-300: #3a8ffd;
   --clr-blue-400: #2584ff;
   --clr-blue-500: #126de4;
 
@@ -95,7 +93,6 @@
 
   /* ---------- Color: brand fills ---------- */
   --color-surface-primary: var(--clr-blue-400);
-  --color-surface-primary-hover: var(--clr-blue-300);
   --color-surface-primary-strong: var(
     --clr-blue-500
   ); /* badge on primary card header */
@@ -118,8 +115,6 @@
   --color-icon-success: var(--clr-teal-500);
 
   /* ---------- Color: Borders & rings ---------- */
-  --color-border-default: var(--clr-neutral-300); /* inputs, input groups */
-  --color-border-strong: var(--clr-indigo-950); /* outline button */
   --color-border-on-dark: var(--clr-neutral-900); /* nav item dividers */
   --color-border-on-dark-strong: var(--clr-neutral-800); /* footer dividers */
   --color-ring-on-dark: var(--clr-neutral-600); /* nav toggler ring */
