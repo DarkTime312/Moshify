@@ -14,6 +14,7 @@
   --card-header-bg: var(--color-surface-secondary);
   --badge-bg: color-mix(in oklab, var(--card-header-bg), black 12%);
   --badge-font-size: var(--font-size-s);
+  --base-scale: 1;
 
   position: relative;
   display: flex; /* To enforce equal card heights */
@@ -23,21 +24,18 @@
   overflow: hidden;
   border-radius: var(--radius-s);
   box-shadow: 0 0 20px 10px var(--color-shadow-card);
+  transform: scale(var(--base-scale));
   transition: transform 0.2s ease-out;
 
   &:hover {
-    transform: scale(1.05);
+    transform: scale(calc(var(--base-scale) + 0.05));
   }
 
   &[data-featured] {
     --card-header-bg: var(--color-surface-primary);
 
     @media screen and (width >= 59em) {
-      transform: scale(1.1);
-
-      &:hover {
-        transform: scale(1.15);
-      }
+      --base-scale: 1.1;
     }
   }
 }
@@ -64,6 +62,7 @@
 
 .price-plan__title {
   font-size: var(--font-size-l);
+  font-weight: 500;
   color: inherit;
 }
 
