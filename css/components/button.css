@@ -13,7 +13,7 @@
   white-space: nowrap;
   cursor: pointer;
   background-color: var(--button-bg);
-  border: 2px solid var(--button-border-color);
+  border: 2px solid var(--button-border-color, transparent);
   border-radius: var(--radius-xl);
   transition:
     color var(--button-animation-speed),
@@ -23,18 +23,23 @@
 
 .button:hover,
 .button:focus-visible {
-  color: var(--button-hover-color);
-  background-color: var(--button-hover-bg);
-  border-color: var(--button-hover-border-color);
+  color: var(--button-hover-color, var(--button-color));
+
+  /* Automatically darken whatever --button-bg is by 15% on hover, 
+     unless a specific --button-hover-bg is provided! */
+  background-color: var(
+    --button-hover-bg,
+    color-mix(in oklab, var(--button-bg), black 15%)
+  );
+  border-color: var(
+    --button-hover-border-color,
+    var(--button-border-color, transparent)
+  );
 }
 
 .button[data-variant="accent"] {
   --button-color: var(--color-text-on-color);
-  --button-hover-color: var(--button-color);
   --button-bg: var(--color-surface-accent);
-  --button-hover-bg: var(--color-surface-accent-hover);
-  --button-border-color: transparent;
-  --button-hover-border-color: var(--button-border-color);
 }
 
 .button[data-variant="outline"] {
@@ -43,14 +48,9 @@
   --button-bg: var(--color-surface-base);
   --button-hover-bg: var(--button-color);
   --button-hover-color: var(--button-bg);
-  --button-hover-border-color: var(--button-color);
 }
 
 .button[data-variant="secondary"] {
   --button-color: var(--color-text-on-color);
-  --button-hover-color: var(--button-color);
   --button-bg: var(--color-surface-secondary);
-  --button-hover-bg: var(--color-surface-secondary-hover);
-  --button-border-color: transparent;
-  --button-hover-border-color: var(--button-border-color);
 }

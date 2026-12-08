@@ -40,7 +40,6 @@
 
   /* ---------- Color: Orange ---------- */
   --clr-orange-500: #ff3400;
-  --clr-orange-800: #aa2706;
 
   /* ---------- Typography: Font families ---------- */
   --ff-inter: "Inter", arial, helvetica, sans-serif;
@@ -104,7 +103,6 @@
   ); /* badge on secondary card header */
 
   --color-surface-accent: var(--clr-orange-500);
-  --color-surface-accent-hover: var(--clr-orange-800);
   --color-surface-brand-dark: var(
     --clr-indigo-950
   ); /* card ribbon / featured tag */
