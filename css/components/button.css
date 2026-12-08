@@ -10,10 +10,11 @@
   font-weight: 600;
   color: var(--button-color);
   text-transform: uppercase;
+  white-space: nowrap;
   cursor: pointer;
   background-color: var(--button-bg);
   border: 2px solid var(--button-border-color);
-  border-radius: 100vw;
+  border-radius: var(--radius-xl);
   transition:
     color var(--button-animation-speed),
     background-color var(--button-animation-speed),

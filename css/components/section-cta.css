@@ -28,10 +28,6 @@
     max-inline-size: none; /* Override global reset */
   }
 
-  .button {
-    flex-shrink: 0; /* To avoid button's text from wrapping */
-  }
-
   @media screen and (width >= 48em) {
     flex-direction: row;
     justify-content: space-between;
