@@ -9,12 +9,7 @@
 }
 
 .section-panel__layout {
-  display: grid;
-  gap: var(--space-l);
-
-  @media screen and (width >= 48em) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+  --grid-gap: var(--space-l);
 }
 
 .section-panel__image {

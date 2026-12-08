@@ -1,11 +1,7 @@
 .showcase {
-  display: grid;
-  gap: var(--space-xl-2xl) var(--space-m-l);
-  justify-items: center;
-
-  @media screen and (width >= 48em) {
-    grid-template-columns: repeat(2, 1fr);
-  }
+  --grid-row-gap: var(--space-xl-2xl);
+  --grid-col-gap: var(--space-m-l);
+  --grid-horizontal-alignment: center;
 }
 
 .showcase__title {

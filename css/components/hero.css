@@ -6,13 +6,9 @@
 }
 
 .hero__layout {
-  display: grid;
-  gap: var(--space-m-l);
-  place-items: center center;
-
-  @media screen and (width >= 48em) {
-    grid-template-columns: 1fr 1fr;
-  }
+  --grid-gap: var(--space-m-l);
+  --grid-vertical-alignment: center;
+  --grid-horizontal-alignment: center;
 }
 
 .hero__content {

@@ -440,3 +440,51 @@ Your CSS takes absolute control over how they are framed in the layout!
     border-radius: 50%;
   }
 }
+
+/* ==========================
+            Grid 
+   ========================== */
+@property --grid-gap {
+  syntax: "*";
+  inherits: false;
+}
+
+@property --grid-row-gap {
+  syntax: "*";
+  inherits: false;
+}
+
+@property --grid-col-gap {
+  syntax: "*";
+  inherits: false;
+}
+
+@property --grid-vertical-alignment {
+  syntax: "*";
+  inherits: false;
+}
+
+@property --grid-horizontal-alignment {
+  syntax: "*";
+  inherits: false;
+}
+
+.l-grid {
+  display: grid;
+  gap: var(--grid-row-gap, var(--grid-gap, var(--space-s-m)))
+    var(--grid-col-gap, var(--grid-gap, var(--space-s-m)));
+  place-items: var(--grid-vertical-alignment, stretch)
+    var(--grid-horizontal-alignment, stretch);
+
+  &[data-grid-type="2-columns-medium"] {
+    @media screen and (width >= 48em) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  &[data-grid-type="3-columns-large"] {
+    @media screen and (width >= 59em) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+}

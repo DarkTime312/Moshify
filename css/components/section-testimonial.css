@@ -1,14 +1,11 @@
 .testimonial {
-  display: grid;
-  gap: var(--space-l) 0;
-  align-items: center;
+  --grid-row-gap: var(--space-l);
+  --grid-col-gap: 0;
+  --grid-vertical-alignment: center;
+
   padding: var(--space-m-l);
   border-radius: var(--radius-s);
   box-shadow: 0 0 20px 10px var(--color-shadow-card);
-
-  @media screen and (width >= 48em) {
-    grid-template-columns: repeat(2, 1fr);
-  }
 
   blockquote,
   p {
