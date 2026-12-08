@@ -11,7 +11,8 @@
 }
 
 .price-plan {
-  --badge-bg: var(--color-surface-secondary-strong);
+  --card-header-bg: var(--color-surface-secondary);
+  --badge-bg: color-mix(in oklab, var(--card-header-bg), black 12%);
   --badge-font-size: var(--font-size-s);
 
   position: relative;
@@ -30,7 +31,6 @@
 
   &[data-featured] {
     --card-header-bg: var(--color-surface-primary);
-    --badge-bg: var(--color-surface-primary-strong);
 
     @media screen and (width >= 59em) {
       transform: scale(1.1);
@@ -46,7 +46,7 @@
   padding: var(--space-s);
   padding-inline-end: var(--space-l);
   color: var(--color-text-on-color);
-  background-color: var(--card-header-bg, var(--color-surface-secondary));
+  background-color: var(--card-header-bg);
 
   .price-plan[data-featured] &::before {
     position: absolute;

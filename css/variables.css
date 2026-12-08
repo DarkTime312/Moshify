@@ -26,11 +26,9 @@
 
   /* ---------- Color: Cyan ---------- */
   --clr-cyan-400: #00d9ff;
-  --clr-cyan-500: #02cdf1;
 
   /* ---------- Color: Blue ---------- */
   --clr-blue-400: #2584ff;
-  --clr-blue-500: #126de4;
 
   /* ---------- Color: Indigo ---------- */
   --clr-indigo-950: #1b0760;
@@ -92,16 +90,7 @@
 
   /* ---------- Color: brand fills ---------- */
   --color-surface-primary: var(--clr-blue-400);
-  --color-surface-primary-strong: var(
-    --clr-blue-500
-  ); /* badge on primary card header */
-
   --color-surface-secondary: var(--clr-cyan-400);
-  --color-surface-secondary-hover: var(--clr-cyan-500);
-  --color-surface-secondary-strong: var(
-    --clr-cyan-500
-  ); /* badge on secondary card header */
-
   --color-surface-accent: var(--clr-orange-500);
   --color-surface-brand-dark: var(
     --clr-indigo-950
