@@ -469,22 +469,32 @@ Your CSS takes absolute control over how they are framed in the layout!
   inherits: false;
 }
 
+@property --grid-columns {
+  syntax: "*";
+  inherits: false;
+}
+
 .l-grid {
   display: grid;
+  grid-template-columns: repeat(var(--grid-columns, 1), minmax(0, 1fr));
   gap: var(--grid-row-gap, var(--grid-gap, var(--space-s-m)))
     var(--grid-col-gap, var(--grid-gap, var(--space-s-m)));
   place-items: var(--grid-vertical-alignment, stretch)
     var(--grid-horizontal-alignment, stretch);
 
-  &[data-grid-type="2-columns-medium"] {
-    @media screen and (width >= 48em) {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+  @media screen and (width >= 48em) {
+    &[data-grid-md="2"] {
+      --grid-columns: 2;
+    }
+
+    &[data-grid-md="5"] {
+      --grid-columns: 5;
     }
   }
 
-  &[data-grid-type="3-columns-large"] {
-    @media screen and (width >= 59em) {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+  @media screen and (width >= 59em) {
+    &[data-grid-lg="3"] {
+      --grid-columns: 3;
     }
   }
 }

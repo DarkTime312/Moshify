@@ -19,13 +19,8 @@
 }
 
 .page-footer__layout {
-  display: grid;
-
-  @media screen and (width >= 48em) {
-    grid-template-columns: repeat(5, 1fr);
-    gap: var(--space-s);
-    justify-items: end;
-  }
+  --grid-col-gap: var(--space-s);
+  --grid-row-gap: 0;
 }
 
 .footer-nav {
