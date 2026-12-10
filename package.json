@@ -9,15 +9,10 @@
   ],
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "mkdist": "node -e \"require('fs').mkdirSync('dist', { recursive: true })\"",
-    "precompile": "npm run mkdist",
-    "compile": "lightningcss --bundle --sourcemap css/main.css -o dist/main.css",
-    "predev": "npm run compile",
-    "dev": "chokidar \"css/**/*.css\" -c \"lightningcss --bundle --sourcemap css/main.css -o dist/main.css\"",
-    "prebuild": "npm run mkdist",
-    "build": "lightningcss --bundle --minify --browserslist --sourcemap css/main.css -o dist/main.css",
-    "postbuild": "postcss dist/main.css --replace"
+    "dev": "vite",
+    "build": "vite build",
+    "prepreview": "npm run build",
+    "preview": "vite preview"
   },
   "repository": {
     "type": "git",
@@ -26,16 +21,16 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/DarkTime312/Moshify/issues"
   },
   "homepage": "https://github.com/DarkTime312/Moshify#readme",
   "devDependencies": {
     "@csstools/postcss-cascade-layers": "^6.0.2",
-    "chokidar-cli": "^3.0.0",
-    "lightningcss-cli": "^1.33.0",
+    "browserslist": "^4.29.6",
+    "lightningcss": "^1.33.0",
     "postcss": "^8.5.34",
-    "postcss-cli": "^12.0.0"
+    "vite": "^8.4.2"
   }
 }
