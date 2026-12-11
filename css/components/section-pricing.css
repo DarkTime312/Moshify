@@ -50,9 +50,11 @@
   }
 
   &:dir(ltr) {
-    padding-inline: var(--space-2xs) var(--space-m);
-    content: "Popular";
-    transform: translateX(90%) rotate(90deg);
+    .price-plan[data-featured] &::before {
+      padding-inline: var(--space-2xs) var(--space-m);
+      content: "Popular";
+      transform: translateX(90%) rotate(90deg);
+    }
   }
 
   /* RTL / Persian adjustment */
