@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="وب‌سایت‌های خود را در کمتر از ۶۰ ثانیه با میزبانی ابری حرفه‌ای راه‌اندازی کنید."
+    />
+    <meta property="og:title" content="Moshify — Go Online for Just $9" />
+    <meta
+      property="og:description"
+      content="Moshify is an imginary cloud hosting company. It's designed to teach people how to build modern websites using HTML5 and CSS3. To learn how to build this website from scratch, get the Ultimate HTML and CSS course on codewithmosh.com."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://moshified.com/moshify.jpg" />
+    <meta property="og:url" content="http://moshified.com" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="fonts/Vazirmatn-VariableFont_wght.woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <script src="js/main.js" type="module"></script>
+    <title>موشیفای — فقط با ۹ دلار آنلاین شوید</title>
+  </head>
+  <body>
+    <a href="#main-content" class="button skip-link" data-variant="accent"
+      >پرش به محتوای اصلی</a
+    >
+
+    <header class="page-header [ l-region ]" data-region-space="tight">
+      <div
+        class="page-header__layout [ l-wrapper l-cluster ]"
+        data-cluster-type="repel"
+        data-wrapper-size="no-limit"
+      >
+        <a href="/" aria-label="Moshify Home page">
+          <svg class="logo" aria-hidden="true" viewBox="14 0 195 54">
+            <use href="images/sprite.svg#logo"></use>
+          </svg>
+        </a>
+
+        <button
+          aria-label="Menu"
+          aria-expanded="false"
+          class="hamburger"
+          aria-controls="primary-nav"
+        >
+          <svg width="32" height="32" aria-hidden="true">
+            <use href="images/sprite.svg#menu"></use>
+          </svg>
+        </button>
+
+        <nav
+          class="primary-nav collapsible-on-mobile"
+          aria-label="primary navigation"
+          id="primary-nav"
+        >
+          <ul class="primary-nav__list" role="list">
+            <li class="primary-nav__item">
+              <a href="#" class="primary-nav__link">میزبانی وب</a>
+            </li>
+            <li class="primary-nav__item">
+              <a href="#" class="primary-nav__link">سرور مجازی</a>
+            </li>
+            <li class="primary-nav__item">
+              <a href="#" class="primary-nav__link">دامنه</a>
+            </li>
+            <li class="primary-nav__item">
+              <a href="#" class="primary-nav__link">تعرفه‌ها</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main id="main-content">
+      <section class="hero [ l-region ]" data-region-slant="right">
+        <div class="[ l-wrapper ]">
+          <div class="hero__layout [ l-grid ]" data-grid-md="2">
+            <div class="hero__content [ l-flow ]" data-flow-space="l">
+              <h1
+                class="hero__title"
+                data-animate="zoom-in-up"
+                data-animate-state="visible"
+              >
+                میزبانی ابری برای حرفه‌ای‌ها
+              </h1>
+              <p class="hero__description">
+                وب‌سایت خود را در کمتر از ۶۰ ثانیه راه‌اندازی کنید.
+              </p>
+              <div class="[ l-cluster ]" data-cluster-center>
+                <a href="#" class="button" data-variant="accent">شروع کنید</a>
+              </div>
+            </div>
+            <picture
+              class="hero__image"
+              data-animate="zoom-in"
+              data-animate-state="visible"
+            >
+              <source
+                srcset="images/banner@1x.avif 1x, images/banner@2x.avif 2x"
+                type="image/avif"
+              />
+              <img
+                src="images/banner@1x.png"
+                srcset="images/banner@1x.png 1x, images/banner@2x.png 2x"
+                width="600"
+                height="648"
+                alt="Illustration of central web servers connected to laptops, a tablet, and a phone showing .com, .net, .org, and .in domains."
+                fetchpriority="high"
+              />
+            </picture>
+          </div>
+        </div>
+      </section>
+      <section
+        class="section-search-domain [ l-region ]"
+        data-animate="zoom-in-up"
+        data-region-space="spacious"
+      >
+        <div class="[ l-wrapper l-flow ]" data-flow-space="l">
+          <header class="section-header [ l-flow ]">
+            <h2>شروع قیمت از ماهانه ۱۰ دلار</h2>
+            <p>
+              دامنه دلخواه خود را جستجو کنید و همین امروز کسب‌وکار آنلاین خود را
+              بسازید.
+            </p>
+          </header>
+
+          <form
+            class="search-domain [ l-flow ]"
+            action="/search"
+            method="POST"
+            data-flow-space="2xl"
+          >
+            <div class="search-domain__search-box">
+              <label class="[ u-visually-hidden ]" for="domain-name"
+                >Enter domain name:</label
+              >
+
+              <input
+                type="search"
+                class="search-domain__name"
+                id="domain-name"
+                name="domain-name"
+                required
+                placeholder="نام دامنه را اینجا وارد کنید..."
+              />
+              <button
+                type="submit"
+                class="search-domain__button button"
+                data-variant="accent"
+              >
+                <svg aria-hidden="true" width="16" height="16">
+                  <use href="images/sprite.svg#search"></use>
+                </svg>
+                جستجو <span class="[ u-visually-hidden ]">برای دامنه</span>
+              </button>
+            </div>
+
+            <fieldset
+              class="search-domain__type [ l-auto-grid ]"
+              data-grid-mode="fit"
+            >
+              <legend class="[ u-visually-hidden ]">
+                Choose domain extension
+              </legend>
+
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-com"
+                  name="type"
+                  value="dot-com"
+                  checked
+                />
+                <label class="search-domain__radio-label badge" for="dot-com">
+                  <span class="[ u-visually-hidden ]">buy</span> .com
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $9</label
+                >
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-sg"
+                  name="type"
+                  value="dot-sg"
+                />
+                <label class="search-domain__radio-label badge" for="dot-sg">
+                  <span class="[ u-visually-hidden ]">buy</span> .sg
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $10</label
+                >
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-space"
+                  name="type"
+                  value="dot-space"
+                />
+                <label class="search-domain__radio-label badge" for="dot-space">
+                  <span class="[ u-visually-hidden ]">buy</span> .space
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $11</label
+                >
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-info"
+                  name="type"
+                  value="dot-info"
+                />
+                <label class="search-domain__radio-label badge" for="dot-info">
+                  <span class="[ u-visually-hidden ]">buy</span> .info
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $14</label
+                >
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-net"
+                  name="type"
+                  value="dot-net"
+                />
+                <label class="search-domain__radio-label badge" for="dot-net">
+                  <span class="[ u-visually-hidden ]">buy</span> .net
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $10</label
+                >
+              </div>
+              <div>
+                <input
+                  type="radio"
+                  class="search-domain__radio-button [ u-visually-hidden ]"
+                  id="dot-xyz"
+                  name="type"
+                  value="dot-xyz"
+                />
+                <label class="search-domain__radio-label badge" for="dot-xyz">
+                  <span class="[ u-visually-hidden ]">buy</span> .xyz
+                  <span class="[ u-visually-hidden ]">domain at price of</span>
+                  $10</label
+                >
+              </div>
+            </fieldset>
+          </form>
+        </div>
+      </section>
+
+      <section class="section-pricing [ l-region ]" data-animate="fade-up">
+        <h2 class="[ u-visually-hidden ]">Pricing Plans</h2>
+
+        <div
+          class="section-pricing__layout [ l-wrapper l-grid ]"
+          data-grid-lg="3"
+        >
+          <article class="price-plan">
+            <header class="price-plan__header [ l-flow ]">
+              <h3 class="price-plan__title">پایه</h3>
+              <div class="price-plan__price-wrapper [ l-cluster ]">
+                <p class="price-plan__price"><span>۱۴ دلار</span> / ماهانه</p>
+                <span class="price-plan__discount badge">۱۰٪ تخفیف</span>
+              </div>
+              <p class="price-plan__description">شروعی آسان در فضای ابری</p>
+            </header>
+            <div class="price-plan__body [ l-flow ]" data-flow-space="xl">
+              <ul
+                class="price-plan__list icon-list [ l-flow ]"
+                role="list"
+                data-flow-space="xs"
+              >
+                <li class="price-plan__item">وب‌سایت نامحدود</li>
+                <li class="price-plan__item">پهنای باند نامحدود</li>
+                <li class="price-plan__item">۱۰۰ گیگابایت حافظه SSD</li>
+                <li class="price-plan__item">۳ گیگابایت رم اختصاصی</li>
+              </ul>
+              <a
+                href="#"
+                class="price-plan__button button"
+                data-variant="outline"
+                >خرید سرویس</a
+              >
+            </div>
+          </article>
+          <article class="price-plan" data-featured>
+            <header class="price-plan__header [ l-flow ]">
+              <h3 class="price-plan__title">حرفه‌ای</h3>
+              <div class="price-plan__price-wrapper [ l-cluster ]">
+                <p class="price-plan__price"><span>۲۴ دلار</span> / ماهانه</p>
+                <span class="price-plan__discount badge">۲۰٪ تخفیف</span>
+              </div>
+              <p class="price-plan__description">بهترین تجربه میزبانی ابری</p>
+            </header>
+            <div class="price-plan__body [ l-flow ]" data-flow-space="xl">
+              <ul
+                class="price-plan__list icon-list [ l-flow ]"
+                role="list"
+                data-flow-space="xs"
+              >
+                <li class="price-plan__item">وب‌سایت نامحدود</li>
+                <li class="price-plan__item">پهنای باند نامحدود</li>
+                <li class="price-plan__item">۱۰۰ گیگابایت حافظه SSD</li>
+                <li class="price-plan__item">۳ گیگابایت رم اختصاصی</li>
+                <li class="price-plan__item">۲ هسته پردازنده (CPU)</li>
+              </ul>
+              <a
+                href="#"
+                class="price-plan__button button"
+                data-variant="outline"
+                >خرید سرویس</a
+              >
+            </div>
+          </article>
+          <article class="price-plan">
+            <header class="price-plan__header [ l-flow ]">
+              <h3 class="price-plan__title">سازمانی</h3>
+              <div class="price-plan__price-wrapper [ l-cluster ]">
+                <p class="price-plan__price"><span>۵۴ دلار</span> / ماهانه</p>
+                <span class="price-plan__discount badge">۱۰٪ تخفیف</span>
+              </div>
+              <p class="price-plan__description">
+                قدرت حداکثری برای سایت‌های پرترافیک
+              </p>
+            </header>
+            <div class="price-plan__body [ l-flow ]" data-flow-space="xl">
+              <ul
+                class="price-plan__list icon-list [ l-flow ]"
+                role="list"
+                data-flow-space="xs"
+              >
+                <li class="price-plan__item">وب‌سایت نامحدود</li>
+                <li class="price-plan__item">پهنای باند نامحدود</li>
+                <li class="price-plan__item">۱۰۰ گیگابایت حافظه SSD</li>
+                <li class="price-plan__item">۳ گیگابایت رم اختصاصی</li>
+                <li class="price-plan__item">۲ هسته پردازنده (CPU)</li>
+              </ul>
+              <a
+                href="#"
+                class="price-plan__button button"
+                data-variant="outline"
+                >خرید سرویس</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="section-showcase [ l-region ]"
+        data-region-space="spacious"
+      >
+        <div class="[ l-wrapper l-flow ]" data-flow-space="fluid-xl-2xl">
+          <header class="section-header [ l-flow ]">
+            <h2>میزبانی ابری برای رشد توقف‌ناپذیر شما</h2>
+            <p>
+              زیرساختی سریع، امن و مقیاس‌پذیر برای اینکه با خیال راحت روی رشد
+              کسب‌وکارتان تمرکز کنید.
+            </p>
+          </header>
+          <ul class="[ l-flow ]" data-flow-space="fluid-2xl-3xl" role="list">
+            <li class="showcase [ l-grid ]" data-grid-md="2">
+              <div
+                class="showcase__content [ l-flow ]"
+                data-animate="fade-right"
+              >
+                <div class="icon-frame [ l-frame ]" data-frame-shape="circle">
+                  <svg aria-hidden="true" class="icon" width="40" height="40">
+                    <use href="images/sprite.svg#easy"></use>
+                  </svg>
+                </div>
+                <h3 class="showcase__title">استفاده فوق‌العاده آسان</h3>
+                <p>
+                  پنل مدیریتی ما به‌گونه‌ای طراحی شده که بدون نیاز به دانش فنی
+                  پیچیده، بتوانید تمام بخش‌های وب‌سایت و سرور خود را تنها با چند
+                  کلیک مدیریت کنید.
+                </p>
+                <a href="#" class="showcase__link">بیشتر بدانید </a>
+              </div>
+              <picture class="showcase__image" data-animate="zoom-in-left">
+                <source
+                  srcset="images/easy@1x.avif 1x, images/easy@2x.avif 2x"
+                  type="image/avif"
+                />
+                <img
+                  srcset="images/easy@1x.jpg 1x, images/easy@2x.jpg 2x"
+                  width="700"
+                  height="478"
+                  src="images/easy@1x.jpg"
+                  alt="Control panel displaying 100 TB memory usage sparklines alongside a resource balance bar chart."
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </li>
+            <li class="showcase [ l-grid ]" data-grid-md="2">
+              <div class="showcase__content [ l-flow ]" data-animate="fade-up">
+                <div class="icon-frame [ l-frame ]" data-frame-shape="circle">
+                  <svg aria-hidden="true" class="icon" width="40" height="40">
+                    <use href="images/sprite.svg#computer"></use>
+                  </svg>
+                </div>
+                <h3 class="showcase__title">وب‌سایت‌هایی با سرعت بی‌نظیر</h3>
+                <p>
+                  با بهره‌گیری از دیسک‌های پرسرعت NVMe و شبکه توزیع محتوای
+                  جهانی، صفحات سایت شما در کسری از ثانیه برای کاربران بارگذاری
+                  می‌شوند.
+                </p>
+                <a href="#" class="showcase__link">بیشتر بدانید </a>
+              </div>
+              <picture class="showcase__image">
+                <source
+                  srcset="images/fast@1x.avif 1x, images/fast@2x.avif 2x"
+                  type="image/avif"
+                />
+                <img
+                  srcset="images/fast@1x.jpg 1x, images/fast@2x.jpg 2x"
+                  width="700"
+                  height="450"
+                  src="images/fast@1x.jpg"
+                  alt="Line chart comparing server requests over time between Web Server 1 and Web Server 2."
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </li>
+            <li class="showcase [ l-grid ]" data-grid-md="2">
+              <div class="showcase__content [ l-flow ]" data-animate="fade-up">
+                <div class="icon-frame [ l-frame ]" data-frame-shape="circle">
+                  <svg aria-hidden="true" class="icon" width="40" height="40">
+                    <use href="images/sprite.svg#wordpress"></use>
+                  </svg>
+                </div>
+                <h3 class="showcase__title">وردپرس آسان‌تر از همیشه</h3>
+                <p>
+                  نصب خودکار با یک کلیک، به‌روزرسانی‌های هوشمند و بهینه‌سازی
+                  اختصاصی برای وردپرس و ووکامرس تا بهترین عملکرد را تجربه کنید.
+                </p>
+                <a href="#" class="showcase__link">بیشتر بدانید </a>
+              </div>
+              <picture class="showcase__image">
+                <source
+                  srcset="
+                    images/wordpress@1x.avif 1x,
+                    images/wordpress@2x.avif 2x
+                  "
+                  type="image/avif"
+                />
+                <img
+                  srcset="
+                    images/wordpress@1x.jpg 1x,
+                    images/wordpress@2x.jpg 2x
+                  "
+                  width="700"
+                  height="422"
+                  src="images/wordpress@1x.jpg"
+                  alt="WordPress e-commerce storefront editor with layout alignment guides over the hero banner."
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </li>
+            <li class="showcase [ l-grid ]" data-grid-md="2">
+              <div
+                class="showcase__content [ l-flow ]"
+                data-animate="fade-left"
+              >
+                <div class="icon-frame [ l-frame ]" data-frame-shape="circle">
+                  <svg aria-hidden="true" class="icon" width="40" height="40">
+                    <use href="images/sprite.svg#clock"></use>
+                  </svg>
+                </div>
+                <h3 class="showcase__title">پشتیبانی تخصصی ۲۴ ساعته</h3>
+                <p>
+                  تیم متخصصان ما در تمام ساعات شبانه‌روز و هفت روز هفته آماده
+                  پاسخگویی و رفع سریع چالش‌های فنی شما از طریق چت آنلاین و تیکت
+                  هستند.
+                </p>
+                <a href="#" class="showcase__link">بیشتر بدانید </a>
+              </div>
+              <picture class="showcase__image" data-animate="fade-right">
+                <source
+                  srcset="images/support@1x.avif 1x, images/support@2x.avif 2x"
+                  type="image/avif"
+                />
+                <img
+                  srcset="images/support@1x.jpg 1x, images/support@2x.jpg 2x"
+                  width="700"
+                  height="471"
+                  src="images/support@1x.jpg"
+                  alt="Dashboard showing 24-hour chat activity chart alongside a live support conversation window."
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section
+        class="section-panel [ l-region ]"
+        data-region-slant="left"
+        data-region-space="spacious"
+      >
+        <div class="[ l-wrapper l-flow ]" data-flow-space="4xl">
+          <header class="section-header">
+            <h2 class="section-panel__title">پنل کاربری ساده و کاربردی</h2>
+          </header>
+          <div class="section-panel__layout [ l-grid ]" data-grid-md="2">
+            <picture class="section-panel__image" data-animate="fade-right">
+              <source
+                srcset="images/ipad@1x.avif 1x, images/ipad@2x.avif 2x"
+                type="image/avif"
+              />
+
+              <img
+                src="images/ipad@1x.png"
+                srcset="images/ipad@1x.png 1x, images/ipad@2x.png 2x"
+                width="700"
+                height="483"
+                alt="Tablet screen displaying an integrations control panel with podcast service cards and social media app connectors."
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+
+            <ul
+              class="panel-features [ l-container l-flow ]"
+              role="list"
+              data-flow-space="fluid-l-xl"
+              data-animate="fade-up"
+            >
+              <li class="panel-feature">
+                <svg
+                  aria-hidden="true"
+                  class="panel-feature__icon icon"
+                  width="40"
+                  height="40"
+                >
+                  <use href="images/sprite.svg#snap"></use>
+                </svg>
+                <div class="panel-feature__content [ l-flow ]">
+                  <h3 class="panel-feature__title">
+                    راه‌اندازی آسان و به‌روزرسانی خودکار
+                  </h3>
+                  <p class="panel-feature__description">
+                    سرویس‌های ابری ما شامل راه‌اندازی سریع برای سایت‌های جدید یا
+                    انتقال سایت‌های فعلی، به همراه به‌روزرسانی خودکار و
+                    مدیریت‌شده وردپرس و ووکامرس هستند.
+                  </p>
+                </div>
+              </li>
+              <li class="panel-feature">
+                <svg
+                  aria-hidden="true"
+                  class="panel-feature__icon icon"
+                  width="40"
+                  height="40"
+                >
+                  <use href="images/sprite.svg#growth"></use>
+                </svg>
+                <div class="panel-feature__content [ l-flow ]">
+                  <h3 class="panel-feature__title">
+                    محیط تست (Staging)، گیت و WP-CLI
+                  </h3>
+                  <p class="panel-feature__description">
+                    با ابزار ساخت محیط تست یک‌کلیکی و پشتیبانی کامل از Git و
+                    WP-CLI، فرآیند توسعه و به‌روزرسانی سایت‌های وردپرسی را
+                    برایتان سریع‌تر و امن‌تر کرده‌ایم.
+                  </p>
+                </div>
+              </li>
+              <li class="panel-feature">
+                <svg
+                  aria-hidden="true"
+                  class="panel-feature__icon icon"
+                  width="40"
+                  height="40"
+                >
+                  <use href="images/sprite.svg#settings"></use>
+                </svg>
+                <div class="panel-feature__content [ l-flow ]">
+                  <h3 class="panel-feature__title">
+                    کش پویا و بهینه‌سازی سرعت
+                  </h3>
+                  <p class="panel-feature__description">
+                    با سیستم کش هوشمند و بهینه‌سازی‌های چندلایه سرور، سرعت
+                    بارگذاری صفحات وب‌سایت خود را تا چند برابر افزایش دهید.
+                  </p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="section-testimonial [ l-region ]"
+        data-region-space="spacious"
+        data-animate="zoom-in"
+      >
+        <div class="[ l-wrapper l-flow ]" data-flow-space="fluid-l-xl">
+          <header class="section-header [ l-flow ]">
+            <h2>نظرات مشتریان ما</h2>
+            <p>
+              ببینید صاحبان کسب‌وکارها و توسعه‌دهندگان درباره تجربه میزبانی در
+              موشیفای چه می‌گویند.
+            </p>
+          </header>
+
+          <div class="testimonial [ l-grid ]" data-grid-md="2">
+            <div class="testimonial__image-box">
+              <picture class="[ l-frame ]" data-frame-shape="square">
+                <source srcset="images/testimonial.avif" type="image/avif" />
+                <img
+                  src="images/testimonial.jpg"
+                  alt="Smiling customer with glasses and a light blue button-down shirt standing with arms crossed."
+                  width="413"
+                  height="385"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </picture>
+              <div
+                class="testimonial__icon-frame icon-frame [ l-frame ]"
+                data-frame-shape="circle"
+              >
+                <svg aria-hidden="true" class="icon" width="30" height="30">
+                  <use href="images/sprite.svg#quotes"></use>
+                </svg>
+              </div>
+            </div>
+            <figure class="testimonial__content [ l-flow ]" data-flow-space="l">
+              <blockquote>
+                <p class="testimonial__quote">
+                  انتقال وب‌سایت‌های شرکت به موشیفای بهترین تصمیم فنی امسال ما
+                  بود. سرعت بارگذاری صفحات به شکل چشمگیری افزایش یافته و تیم
+                  پشتیبانی در هر ساعتی از شبانه‌روز در کمتر از چند دقیقه پاسخگوی
+                  ماست.
+                </p>
+              </blockquote>
+              <figcaption class="testimonial__caption">
+                <svg aria-hidden="true" width="40" height="40">
+                  <use href="images/sprite.svg#line"></use>
+                </svg>
+                <div class="testimonial__info">
+                  <p class="testimonial__name">امیرحسین راد</p>
+                  <p class="testimonial__job-title">
+                    مدیر فنی شرکت توسعه وب پارس
+                  </p>
+                </div>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-cta [ l-wrapper l-region ]">
+        <div class="[ l-flow ]">
+          <h2>آماده شروع هستید؟</h2>
+          <p>
+            میزبانی وبی را انتخاب کنید که شروع را برایتان آسان، سرعت سایتتان را
+            تضمین و مسیر رشدتان را هموار می‌کند! بدون ریسک، همراه با ۱۴ روز
+            ضمانت بازگشت وجه.
+          </p>
+        </div>
+        <a href="#" class="button" data-variant="secondary">شروع کنید </a>
+      </section>
+    </main>
+    <footer class="page-footer [ l-region ]" data-region-space="spacious">
+      <div class="page-footer__layout [ l-wrapper l-grid ]" data-grid-md="5">
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <div class="footer-nav__column">
+            <h2 class="footer-nav__title" id="footer-nav-products-header">
+              محصولات
+            </h2>
+            <button
+              type="button"
+              class="footer-nav__toggle"
+              aria-labelledby="footer-nav-products-header"
+              aria-expanded="true"
+              aria-controls="footer-nav-products"
+            >
+              <svg
+                class="footer-nav__icon"
+                aria-hidden="true"
+                width="24"
+                height="24"
+              >
+                <use href="images/sprite.svg#chevron"></use>
+              </svg>
+            </button>
+
+            <ul
+              role="list"
+              class="collapsible-on-mobile"
+              id="footer-nav-products"
+            >
+              <li><a href="#">میزبانی وب </a></li>
+              <li><a href="#">وردپرس خودکار رایگان </a></li>
+              <li><a href="#">انتقال رایگان سایت</a></li>
+              <li><a href="#">ثبت دامنه </a></li>
+              <li><a href="#">هاست ماهانه</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav__column">
+            <h2 class="footer-nav__title" id="footer-nav-company-header">
+              شرکت
+            </h2>
+            <button
+              type="button"
+              class="footer-nav__toggle"
+              aria-expanded="false"
+              aria-labelledby="footer-nav-company-header"
+              aria-controls="footer-nav-company"
+            >
+              <svg
+                class="footer-nav__icon"
+                aria-hidden="true"
+                width="24"
+                height="24"
+              >
+                <use href="images/sprite.svg#chevron"></use>
+              </svg>
+            </button>
+            <ul
+              role="list"
+              class="collapsible-on-mobile"
+              id="footer-nav-company"
+            >
+              <li><a href="#">درباره ما </a></li>
+              <li><a href="#">همکاری در فروش </a></li>
+              <li><a href="#">وبلاگ</a></li>
+              <li><a href="#">فرصت‌های شغلی </a></li>
+              <li><a href="#">انجمن کاربران </a></li>
+              <li><a href="#">اخبار</a></li>
+              <li><a href="#">میزبانی سبز </a></li>
+            </ul>
+          </div>
+          <div class="footer-nav__column">
+            <h2 class="footer-nav__title" id="footer-nav-support-header">
+              پشتیبانی
+            </h2>
+            <button
+              type="button"
+              class="footer-nav__toggle"
+              aria-expanded="false"
+              aria-labelledby="footer-nav-support-header"
+              aria-controls="footer-nav-support"
+            >
+              <svg
+                class="footer-nav__icon"
+                aria-hidden="true"
+                width="24"
+                height="24"
+              >
+                <use href="images/sprite.svg#chevron"></use>
+              </svg>
+            </button>
+            <ul
+              role="list"
+              class="collapsible-on-mobile"
+              id="footer-nav-support"
+            >
+              <li><a href="#">تماس با ما </a></li>
+              <li><a href="#">پایگاه دانش</a></li>
+              <li><a href="#">تالار گفتگو</a></li>
+              <li><a href="#">وضعیت سرورها </a></li>
+              <li><a href="#">راهنمای میزبانی </a></li>
+              <li><a href="#">محاسبات ابری</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav__column">
+            <h2 class="footer-nav__title" id="footer-nav-domains-header">
+              دامنه‌ها
+            </h2>
+            <button
+              type="button"
+              class="footer-nav__toggle"
+              aria-expanded="false"
+              aria-labelledby="footer-nav-domains-header"
+              aria-controls="footer-nav-domains"
+            >
+              <svg
+                class="footer-nav__icon"
+                aria-hidden="true"
+                width="24"
+                height="24"
+              >
+                <use href="images/sprite.svg#chevron"></use>
+              </svg>
+            </button>
+            <ul
+              role="list"
+              class="collapsible-on-mobile"
+              id="footer-nav-domains"
+            >
+              <li><a href="#">جستجوی دامنه</a></li>
+              <li><a href="#">انتقال دامنه </a></li>
+              <li><a href="#">دامنه رایگان</a></li>
+              <li><a href="#">دامنه XYZ</a></li>
+              <li><a href="#">گواهی SSL ارزان</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="page-footer__about">
+          <a href="/" aria-label="Moshify Home page">
+            <svg
+              class="logo"
+              aria-hidden="true"
+              viewBox="14 10 150 54"
+              data-size="large"
+            >
+              <use href="images/sprite.svg#logo"></use>
+            </svg>
+          </a>
+          <p class="page-footer__copyright">
+            تمامی حقوق محفوظ است &copy;
+            <span id="copyright-year">2020</span> موش همدانی
+          </p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
