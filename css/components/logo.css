@@ -1,6 +1,7 @@
 .logo {
   display: block;
   block-size: var(--logo-size, var(--space-l));
+  direction: ltr; /* Prevents SVG <text> inside the logo from flipping anchor direction in RTL */
 
   &[data-size="large"] {
     --logo-size: var(--space-xl);

@@ -33,6 +33,10 @@
   inset-block-start: 8%;
   inset-inline-end: 0;
   transform: translateX(50%);
+
+  &:dir(rtl) {
+    transform: translateX(-50%);
+  }
 }
 
 .testimonial__quote {

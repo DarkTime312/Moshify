@@ -79,13 +79,18 @@
 
 .footer-nav__icon {
   --icon-size: var(--space-l);
+  --collapsed-rotation: -90deg; /* Default for LTR (points right) */
 
   inline-size: var(--icon-size);
   block-size: var(--icon-size);
   transition: transform 300ms;
 
+  &:dir(rtl) {
+    --collapsed-rotation: 90deg; /* Flips for RTL (points left) */
+  }
+
   .footer-nav__toggle[aria-expanded="false"] & {
-    transform: rotate(-90deg);
+    transform: rotate(var(--collapsed-rotation));
   }
 }
 

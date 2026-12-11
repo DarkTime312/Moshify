@@ -43,13 +43,26 @@
     position: absolute;
     inset-block-start: 0;
     inset-inline-end: 0;
-    padding-inline: var(--space-2xs) var(--space-m);
     font-weight: bold;
-    content: "Popular";
     background-color: var(--color-surface-brand-dark);
     clip-path: polygon(0 0, 100% 0, 85% 48%, 100% 100%, 0 100%);
-    transform: translateX(90%) rotate(90deg);
     transform-origin: top left;
+  }
+
+  &:dir(ltr) {
+    padding-inline: var(--space-2xs) var(--space-m);
+    content: "Popular";
+    transform: translateX(90%) rotate(90deg);
+  }
+
+  /* RTL / Persian adjustment */
+  &:dir(rtl) {
+    .price-plan[data-featured] &::before {
+      padding-block-end: 0.2em;
+      padding-inline: var(--space-m) var(--space-2xs);
+      content: "محبوب";
+      transform: translateX(70%) rotate(90deg);
+    }
   }
 }
 

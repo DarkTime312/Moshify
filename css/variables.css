@@ -41,6 +41,7 @@
 
   /* ---------- Typography: Font families ---------- */
   --ff-inter: "Inter", arial, helvetica, sans-serif;
+  --ff-vazirmatn: "Vazirmatn", tahoma, sans-serif;
 
   /* ===================================================
                      SEMANTIC TOKENS
@@ -123,4 +124,8 @@
 
   /* ---------- Icons ---------- */
   --icon-check: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2216%22%20height%3D%2211%22%20viewBox%3D%220%200%2016%2011%22%3E%3Cdefs%3E%3Cstyle%3E%20.cls-1%20%7B%20fill%3A%20none%3B%20stroke%3A%20%232dd5a7%3B%20stroke-width%3A%202px%3B%20fill-rule%3A%20evenodd%3B%20%7D%20%3C%2Fstyle%3E%3C%2Fdefs%3E%3Cpath%20id%3D%22Shape_10_copy_5%22%20data-name%3D%22Shape%2010%20copy%205%22%20class%3D%22cls-1%22%20d%3D%22M2%2C4L6%2C8l8-8%22%2F%3E%3C%2Fsvg%3E");
+}
+
+:root:lang(fa) {
+  --font-family-body: "Inter", "Vazirmatn", tahoma, sans-serif;
 }

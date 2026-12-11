@@ -9,10 +9,16 @@
 }
 
 .showcase__link {
+  --arrow-hover-offset: 5px;
+
   display: inline-block;
   font-weight: bold;
   color: var(--color-text-accent);
   text-transform: uppercase;
+
+  &:dir(rtl) {
+    --arrow-hover-offset: -5px;
+  }
 }
 
 .showcase__link::after {
@@ -24,7 +30,7 @@
 
 .showcase__link:hover::after,
 .showcase__link:focus-visible::after {
-  transform: translateX(5px);
+  transform: translateX(var(--arrow-hover-offset));
 }
 
 .showcase__image {
